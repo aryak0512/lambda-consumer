@@ -1,0 +1,18 @@
+# Gradle
+.gradle/
+build/
+
+# AWS SAM
+.aws-sam/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
